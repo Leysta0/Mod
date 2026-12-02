@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "modpackbadge",
+  "version": "${version}",
+  "name": "Modpack Nametag Badge",
+  "description": "Adds a badge icon in front of player nametags.",
+  "environment": "client",
+  "mixins": ["modpackbadge.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-resource-loader-v1": "*"
+  }
+}

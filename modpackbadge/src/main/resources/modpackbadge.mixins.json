@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "package": "com.modpackbadge.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["EntityRendererMixin"],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
